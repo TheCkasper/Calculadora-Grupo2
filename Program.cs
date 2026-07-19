@@ -45,7 +45,14 @@ class Program
 
                 case 3:
                     Console.WriteLine("Has seleccionado Multiplicación.");
-                    break;
+                    Console.Write("Ingrese el primer número: ");
+                    num1 = double.Parse(Console.ReadLine());
+
+                    Console.Write("Ingrese el segundo número: ");
+                    num2 = double.Parse(Console.ReadLine());
+                   Console.WriteLine("Resultado: " + Multiplicar (num1, num2));
+                   
+                   break;
                 case 4:
                     Console.WriteLine("Has seleccionado División.");
                     break;
@@ -75,5 +82,10 @@ class Program
     double resultado = num1 + num2;
 
     Console.WriteLine("La suma es: " + resultado);
+}
+// Función de multiplicación
+static double Multiplicar(double a, double b)
+{
+    return a * b;
 }
 }
