@@ -55,7 +55,14 @@ class Program
                    break;
                 case 4:
                     Console.WriteLine("Has seleccionado División.");
-                    break;
+                    Console.Write("Ingrese el primer número: ");
+                    num1 = double.Parse(Console.ReadLine());
+                    
+                    Console.Write("Ingrese el segundo número: ");
+                    num2 = double.Parse(Console.ReadLine());
+                   Console.WriteLine("Resultado: " + Dividir (num1, num2));
+                   
+                   break;
                 default:
                     Console.WriteLine("Opción inválida.");
                     break;
@@ -71,6 +78,7 @@ class Program
             }
         }
     }
+    // Función de suma
     static void Suma()
 {
     Console.Write("Ingrese el primer número: ");
@@ -87,5 +95,15 @@ class Program
 static double Multiplicar(double a, double b)
 {
     return a * b;
+}
+// Función de división
+static double Dividir(double a, double b)
+{
+    if (b == 0)
+    {
+        Console.WriteLine("Error: No se puede dividir entre cero.");
+        return 0;
+    }
+    return a / b;
 }
 }
